@@ -1,0 +1,86 @@
+body {
+    background-color: rgb(234, 238, 195);
+    color: black;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    color: crimson;
+    
+}
+
+.container {
+    width: 40%;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: white;
+    padding: 20px;
+    /* height: 550px; */
+    border-radius: 10px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+ul{
+    max-height: 60vh;
+    overflow-y: auto;
+    margin-top: 10px;
+    /* padding-left: 10px; */
+}
+
+input {
+   flex: 1;
+   padding: 12px;
+   font-size: 18px;
+   border: 2px solid black;
+   border-radius: 10px;
+}
+
+input:hover{
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px rgb(119, 119, 115);
+}
+
+#addBtn {
+    padding: 8px 12px;
+    background-color: rgb(165, 150, 233);
+    border: 2px solid black;
+    border-radius: 10px;
+    color: white;
+    /* font-size: 14px; */
+}
+
+#addBtn:hover {
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgb(202, 166, 236);
+}
+
+li {
+    padding: 6px 6px 14px 6px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid;
+    list-style: bullet;
+    font-size: 21px;
+    align-items: center;
+    color: rgb(39, 139, 0);
+}
+
+li button {
+    margin-left: 20px;
+    font-size: 12px;
+    padding: 4px 8px;
+    color: white;
+    background-color:  rgb(165, 150, 233);
+    border: 2px solid black;
+    border-radius: 10px;
+}
